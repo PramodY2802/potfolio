@@ -1,940 +1,430 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Pramod Yadav | Freelance Full-Stack Developer</title>
+  <meta name="description" content="Pramod Yadav is a freelance full-stack developer building production-ready web applications, SaaS platforms, dashboards, LMS systems, APIs and business solutions with React, Node.js, Java and databases.">
+  <meta name="keywords" content="Full Stack Developer, Freelance Developer, React Developer, Node.js Developer, Java Developer, SaaS Development, Web Application Development, LMS Development, Admin Dashboard Developer">
+  <meta name="author" content="Pramod Yadav">
+  <meta property="og:title" content="Pramod Yadav | Freelance Full-Stack Developer">
+  <meta property="og:description" content="Production-ready web applications, SaaS platforms, dashboards, LMS systems, APIs and business solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pramod-potfolio.vercel.app/">
+  <meta property="og:image" content="https://pramod-potfolio.vercel.app/assets/img/lms2.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pramod-potfolio.vercel.app/">
 
-  <title>Pramod Yadav-Portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
   <link href="assets/img/logo.jpg" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i|Playfair+Display:400,400i,500,500i,600,600i,700,700i&subset=cyrillic" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Lonely
-  * Updated: Mar 10 2023 with Bootstrap v5.2.3
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-lonely/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-
-  <!-- Add this in <head> section -->
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-
 </head>
 
 <body>
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column align-items-center justify-content-center">
-    <br><br><br><br><br><br><br><br><br><br><br><br>
-    <h1 style="color:blue;">Hi, I'm Pramod!</h1>
-    <h2 style="color: blue;">I am a Developer</h2>
-    <a href="#about" class="btn-get-started scrollto"><i class="bi bi-chevron-double-down"></i></a>
-  </section><!-- End Hero -->
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex align-items-center">
-    <div class="container d-flex align-items-center justify-content-between">
-
-      <div class="logo">
-        <h1><a href="index.html">Portfolio</a></h1>
-        <!-- Uncomment below if you prefer to use an image logo -->
-        <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
-      </div>
-
-      <nav id="navbar" class="navbar">
+  <header id="header" class="site-header fixed-top">
+    <div class="container-xl d-flex align-items-center justify-content-between">
+      <a class="brand" href="#hero" aria-label="Pramod Yadav home">Pramod Yadav</a>
+      <nav id="navbar" class="navbar" aria-label="Primary navigation">
         <ul>
           <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="#about">About</a></li>
-          <li><a class="nav-link scrollto" href="#skill">Skill</a></li>
-          <li><a class="nav-link scrollto" href="#resume">Resume</a></li>
-          <!-- <li><a class="nav-link scrollto" href="#services">Services</a></li> -->
           <li><a class="nav-link scrollto" href="#portfolio">Projects</a></li>
-          <li class="dropdown"><a href="#"><span>Social_Media</span> <i class="bi bi-chevron-down"></i></a>
-            <ul>
-              <li><a href="https://www.instagram.com/">INSTAGRAM</a></li>
-              <li><a href="https://www.facebook.com/profile.php?id=100033738067307">FACEBOOK</a></li>
-              <li><a href="https://www.linkedin.com/in/pramod-yadav-620808202?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LINKED IN</a></li>
-              <li><a href="https://github.com/PramodY2802">GIT HUB</a></li>
-              <!-- <li class="dropdown"><a href="#"><span>FACEBOOK</span></a> -->
-              </li>
-            </ul>
-          </li>
+          <li><a class="nav-link scrollto" href="#services">Services</a></li>
+          <li><a class="nav-link scrollto" href="#about">About</a></li>
           <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
+          <li><a class="nav-cta scrollto" href="#contact">Hire Me</a></li>
         </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
-
+        <i class="bi bi-list mobile-nav-toggle" aria-label="Toggle navigation"></i>
+      </nav>
     </div>
-  </header><!-- End Header -->
+  </header>
 
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="row no-gutters">
-          <div class="image col-xl-5 d-flex align-items-stretch justify-content-center justify-content-lg-start"></div>
-          <div class="col-xl-7 ps-0 ps-lg-5 pe-lg-1 d-flex align-items-stretch">
-            <div class="content d-flex flex-column justify-content-center">
-              <h3>About Me !!!</h3>
-              <p>
-                My name is Pramod Yadav, and I am an aspiring Full Stack Developer with a strong background in Java full stack and web development. I completed my Bachelor of Technology in Computer Science Engineering from Dr. DY Patil College of Engineering and Innovation, Varale, Pune (Savitribai Phule Pune University), with a CGPA of 8.24/10.
-              </p>
-              <br>
-              <p>
-                I have gained valuable hands-on experience through my work on real-time projects during internships and full-time roles. During my time at <strong>P2D IT Debuggers Pvt. Ltd.</strong>, I contributed to developing an AI-driven Learning Management System, where I honed my skills in full stack implementation, debugging, and project workflows. Additionally, I’ve worked with companies like <strong>Elite Software</strong> and <strong>Cyber Success</strong>, where I built and optimized web applications while collaborating with teams on both front-end and back-end technologies.
-              </p>
-              <br>
-              <p>
-                My technical expertise includes Java, Spring Boot, React.js, Node.js, Express.js, MySQL, and MongoDB. I’m passionate about building innovative, user-focused applications and continuously improving my skills through real-world projects and personal development. I thrive in dynamic, collaborative environments and am excited to bring value to new challenges while learning and growing in this ever-evolving field.
-              </p>
-              <br>
-              <p>
-                Feel free to explore my <a href="https://pramod-potfolio.vercel.app/" target="_blank">portfolio</a> to learn more about my projects and journey. Let’s connect and create something impactful together!
-              </p>
-              
-              <div class="row">
-                <div class="col-md-6 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-check"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="9" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Project Complete</strong></p>
-                  </div>
-                </div>
-
-                <div class="col-md-6 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-ui-checks-grid"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Intern&classes</strong></p>
-                  </div>
-                </div>
-
-                <div class="col-md-6 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-journal-richtext"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Cirtificates</strong></p>
-                  </div>
-                </div>
-
-                <div class="col-md-6 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-pc-display"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Workshop/Bootcamp</strong></p>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End .content-->
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="eyebrow">Freelance Full-Stack Developer</p>
+            <h1>Building scalable web applications for real business workflows.</h1>
+            <p class="hero-copy">I build modern, production-ready web applications, SaaS platforms, admin dashboards, LMS systems, REST APIs and custom business tools using React, Node.js, Java, Spring Boot, MySQL and MongoDB.</p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="btn btn-primary-custom scrollto" href="#contact"><i class="bi bi-send"></i> Hire Me</a>
+              <a class="btn btn-secondary-custom scrollto" href="#portfolio"><i class="bi bi-window-stack"></i> View Projects</a>
+              <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1SBxWADReL5oszUyOzYXLXSaHsvGRXT7r/view?usp=sharing"><i class="bi bi-download"></i> Download Resume</a>
+            </div>
           </div>
-        </div>
-
-      </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Skills Section ======= -->
-    <a href="#skill"></a>
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p ><b><center style="color: red;">I Have Below Skill</center></b></p>
-        </div>
-
-        <div class="row skills-content">
-
-          
-
-          <div class="col-lg-4">
-            <h2>Programming Languages</h2>
-
-
-            <div class="progress">
-              <span class="skill">Java Developer <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+          <div class="col-lg-5">
+            <div class="hero-panel" aria-label="Project capability summary">
+              <div>
+                <span class="panel-label">Project Focus</span>
+                <strong>Full-stack builds from UI to database</strong>
               </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">C/C++ <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Python <i class="val">65%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-
-
-            <div class="progress">
-              <span class="skill">Problem Solving <i class="val">65%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Decision Making  <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-4">
-
-            <h2>Web Delopement</h2>
-
-            <div class="progress">
-              <span class="skill">HTML <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            
-            <div class="progress">
-              <span class="skill">CSS <i class="val">70%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Javascript <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">React.js<i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">MongoDB<i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-
-        
-
-          </div>
-
-        
-
-          <div class="col-lg-4">
-
-            <h2>Frameworks</h2>
-
-            <div class="progress">
-              <span class="skill">Bootstrap <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Tailwind <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">SprinBoot <i class="val">65%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-           
-
-            <div class="progress">
-              <span class="skill"> Hibernate <i class="val">65%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill"> Mysql <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Skills Section -->
-
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          <p></p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-12">
-            <h3 class="resume-title">Sumary</h3>
-            <div class="resume-item pb-0">
-              <h4>Pramod Yadav</h4>
-              <h3 style="color:aqua;"><strong>See My Resume Here!!!!</strong></h3>
-              <p>Plss click here --><a target="_blank" style="font-size: larger;" href="https://drive.google.com/file/d/1SBxWADReL5oszUyOzYXLXSaHsvGRXT7r/view?usp=sharing"> Resume</a></p> <br>
-              <p><em>
-                "B.Tech in Computer Science Engineering from Dr. DY Patil College of Engineering and Innovation, Pune. Skilled in programming languages including Java, C/C++, and JavaScript, with hands-on experience in backend technologies such as MySQL, MongoDB, and SQL through real-time project work and internships."
-                </em></p>
-                
-              <p>
               <ul>
-                <li>Pune , Maharastra</li>
-                <li>+8767099725</li>
-                <li>pramodyadav3142@gmail.com</li>
+                <li><i class="bi bi-check2-circle"></i> Authentication, roles and dashboards</li>
+                <li><i class="bi bi-check2-circle"></i> REST APIs and database-backed workflows</li>
+                <li><i class="bi bi-check2-circle"></i> Responsive interfaces for desktop and mobile</li>
+                <li><i class="bi bi-check2-circle"></i> Deployment-ready project delivery</li>
               </ul>
-              </p>
             </div>
-
-            <h3 class="resume-title">Education</h3>
-             
-            <div class="resume-item">
-              <h4>Bachelor Of Engineering(BE)-Computer Engineering</h4>
-              <h5>2020-2024</h5>
-              <p><em>Dr.D.Y.Patil Collage Of Engineering And Innovation </em></p>
-              <p>
-              <ul>
-                <li>I have completed Bachelor's Of Computer Engineering From Savitribai Phule Univertisity at Dr. D. Y. Patil Collage Of Engineering And Innovation, Talegaon,Pune.41507</li>
-                <!-- <li</li>
-                <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
-                <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li> -->
-              </ul>
-              </p>
-            </div>
-
-            <div class="resume-item">
-              <h4>HSC Examination</h4>
-              <h5>2019 - 2020</h5>
-              <p><em>Maharastra Vidyalay barshi,Solapur 413001</em></p>
-              <p></p>
-            </div>
-
-            <div class="resume-item">
-              <h4>SSC Examination</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>New HiSchool Anala,Paranda,Dharashiv 413505</em></p>
-              <p></p>
-            </div>
-           
-           
           </div>
-          <!-- <div class="col-lg-6">
-            <h3 class="resume-title">Degree</h3>
-            <div class="resume-item">
-              <h4>Bachelor Of Engineering(BE)-Computer Engineering</h4>
-              <h5>2023</h5>
-              <p><em>Dr.D.Y.Patil Collage Of Engineering And Innovation </em></p>
-              <p>
-              <ul>
-                <li>I am Currently Pursing Bachelor's Of Computer Engineering From Savitribai Phule Univertisity at Dr. D. Y. Patil Collage Of Engineering And Innovation, Talegaon,Pune.41507</li>
-                <li</li>
-                <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
-                <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li>
-              </ul>
-              </p>
-            </div>
-            <div class="resume-item">
-              <h4>Graphic design specialist</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Stepping Stone Advertising, New York, NY</em></p>
-              <p>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-              </p>
-            </div>
-          </div> -->
         </div>
-
       </div>
-    </section><!-- End Resume Section -->
+    </section>
 
-    <!-- ======= Services Section ======= -->
-    <!-- <section id="services" class="services section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bxl-dribbble"></i></div>
-              <h4 class="title"><a href="">Lorem Ipsum</a></h4>
-              <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-file"></i></div>
-              <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>
-              <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-tachometer"></i></div>
-              <h4 class="title"><a href="">Magni Dolores</a></h4>
-              <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-world"></i></div>
-              <h4 class="title"><a href="">Nemo Enim</a></h4>
-              <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div> -->
-    <!-- </section>End Services Section -->
-
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Projects</h2>
-          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
-        </div>
-
-        <div class="row">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">Java</li>
-              <!-- <li data-filter=".filter-card">Card</li> -->
-              <li data-filter=".filter-web">Web</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row portfolio-container">
-
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/lms2.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>AI-Driven LMS</h4>
-                <p>Java</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/lms2.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Java Project 1"><i class="bx bx-plus"></i></a>
-                <a href="ailms.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/s1.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Real Time Arms Detection</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/s1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Java Project 1"><i class="bx bx-plus"></i></a>
-                <a href="rtsd.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/f1.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Finance App</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/f1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Java Project 1"><i class="bx bx-plus"></i></a>
-                <a href="financeapp.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-          
-
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/Nifty_2.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Java Project 1</h4>
-                <p>Java</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/Nifty_1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Java Project 1"><i class="bx bx-plus"></i></a>
-                <a href="project-details-1.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/news1.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Web 1</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/news1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 1"><i class="bx bx-plus"></i></a>
-                <a href="project-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/B4.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Web 2</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/B4.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 1"><i class="bx bx-plus"></i></a>
-                <a href="project-details-3.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/T1.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Web 3</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/T1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 1"><i class="bx bx-plus"></i></a>
-                <a href="project-details-4.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-           
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/A1.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Web 4</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/A1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 1"><i class="bx bx-plus"></i></a>
-                <a href="#" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/Employee_1.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Java Project 2</h4>
-                <p>Java</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/Employee_1.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Java Project 2"><i class="bx bx-plus"></i></a>
-                <a href="project-detail-2.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Card 2</h4>
-                <p>Card</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Web 2</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>App 3</h4>
-                <p>App</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Card 1</h4>
-                <p>Card</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Card 3</h4>
-                <p>Card</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Web 3</h4>
-                <p>Web</p>
-              </div>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div> -->
-
-        </div>
-
+    <section class="trust-strip" aria-label="Credibility links">
+      <div class="container-xl trust-grid">
+        <a target="_blank" rel="noopener" href="https://github.com/PramodY2802"><i class="bi bi-github"></i> GitHub Projects</a>
+        <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/pramod-yadav-620808202"><i class="bi bi-linkedin"></i> LinkedIn Profile</a>
+        <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1SBxWADReL5oszUyOzYXLXSaHsvGRXT7r/view?usp=sharing"><i class="bi bi-file-earmark-text"></i> Resume</a>
+        <a class="scrollto" href="#contact"><i class="bi bi-envelope"></i> Start a Project</a>
       </div>
-    </section><!-- End Portfolio Section -->
+    </section>
 
-    <!-- ======= Testimonials Section ======= -->
-    <!-- <section id="testimonials" class="testimonials section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+    <section id="portfolio" class="portfolio section-block">
+      <div class="container-xl">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Work</p>
+          <h2>Projects that show how I build business applications</h2>
+          <p>Selected from the existing portfolio because they demonstrate full-stack development, dashboards, APIs, databases, LMS workflows or real operational use cases.</p>
         </div>
 
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
+        <ul id="portfolio-flters" class="project-filters" aria-label="Project filters">
+          <li class="filter-active" data-filter="*">All</li>
+          <li data-filter="fullstack">Full-Stack</li>
+          <li data-filter="lms">LMS</li>
+          <li data-filter="dashboard">Dashboard</li>
+          <li data-filter="business">Business Apps</li>
+          <li data-filter="ai">AI</li>
+        </ul>
 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
+        <div class="project-grid">
+          <article class="project-card" data-category="fullstack lms dashboard ai">
+            <img loading="lazy" src="assets/img/lms2.png" alt="AI-Driven LMS dashboard screenshot">
+            <div class="project-content">
+              <div class="project-topline">
+                <span>Full-Stack LMS</span>
+                <a target="_blank" rel="noopener" href="https://ktpt-lms.in/">Live Demo</a>
               </div>
-            </div>End testimonial item
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-              </div> -->
-            <!-- </div>End testimonial item -->
-
-            <!-- <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
+              <h3>AI-Driven Learning Management System</h3>
+              <p class="value-prop">A learning platform built to improve course delivery, learner engagement and education administration.</p>
+              <dl>
+                <dt>Problem</dt>
+                <dd>Educators need a structured platform to deliver content, track learner progress and understand performance without manual reporting.</dd>
+                <dt>Solution</dt>
+                <dd>Built a web-based LMS with personalized course delivery, progress tracking and AI-based analytics for learning workflows.</dd>
+              </dl>
+              <div class="feature-list">
+                <span>Course delivery</span><span>Progress tracking</span><span>AI analytics</span><span>Educator metrics</span><span>Training workflows</span>
               </div>
-            </div>End testimonial item -->
+              <p class="implementation"><strong>Technical implementation:</strong> Full-stack LMS architecture with application workflows for courses, users, analytics and administration.</p>
+              <p class="stack">Java, React.js, Spring Boot, MySQL, Bootstrap</p>
+              <div class="project-links">
+                <a target="_blank" rel="noopener" href="https://ktpt-lms.in/"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                <a href="ailms.html"><i class="bi bi-file-text"></i> Details</a>
+              </div>
+            </div>
+          </article>
 
-            <!-- <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-              </div> -->
-            <!-- </div>End testimonial item -->
-<!-- 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-              </div> -->
-            <!-- </div>End testimonial item -->
+          <article class="project-card" data-category="fullstack business dashboard">
+            <img loading="lazy" src="assets/img/f1.png" alt="Finance app billing dashboard screenshot">
+            <div class="project-content">
+              <div class="project-topline">
+                <span>Finance Workflow</span>
+                <a target="_blank" rel="noopener" href="https://pyinnovaters.netlify.app/">Live Demo</a>
+              </div>
+              <h3>Finance App</h3>
+              <p class="value-prop">A billing and finance application for calculating bills, tracking expenses and generating invoices.</p>
+              <dl>
+                <dt>Problem</dt>
+                <dd>Financial workflows become slow and error-prone when bills, expenses, approvals and invoices are handled manually.</dd>
+                <dt>Solution</dt>
+                <dd>Developed a full-stack billing application with real-time calculations, invoice generation and manager workflow features.</dd>
+              </dl>
+              <div class="feature-list">
+                <span>Real-time billing</span><span>Expense tracking</span><span>Downloadable invoices</span><span>Approval alerts</span><span>Validation</span>
+              </div>
+              <p class="implementation"><strong>Technical implementation:</strong> React frontend with Node.js backend and MongoDB data storage, with validation and workflow-focused UI.</p>
+              <p class="stack">React.js, Node.js, Express, MongoDB, Bootstrap</p>
+              <div class="project-links">
+                <a target="_blank" rel="noopener" href="https://pyinnovaters.netlify.app/"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                <a href="financeapp.html"><i class="bi bi-file-text"></i> Details</a>
+              </div>
+            </div>
+          </article>
 
-          <!-- </div>
-          <div class="swiper-pagination"></div>
+          <article class="project-card" data-category="fullstack ai dashboard">
+            <img loading="lazy" src="assets/img/s1.png" alt="Real-time arms detection application screenshot">
+            <div class="project-content">
+              <div class="project-topline">
+                <span>AI Security App</span>
+                <a href="rtsd.html">Case Study</a>
+              </div>
+              <h3>Real-Time Arms Detection</h3>
+              <p class="value-prop">A surveillance application using AI object detection to identify weapons and support faster threat response.</p>
+              <dl>
+                <dt>Problem</dt>
+                <dd>Security teams need real-time monitoring and quick alerts instead of reviewing footage after an incident.</dd>
+                <dt>Solution</dt>
+                <dd>Created a full-stack interface around live video stream processing and AI-powered detection workflows.</dd>
+              </dl>
+              <div class="feature-list">
+                <span>Live stream processing</span><span>Object detection</span><span>Instant alerts</span><span>MongoDB records</span><span>Responsive UI</span>
+              </div>
+              <p class="implementation"><strong>Technical implementation:</strong> React interface, Node.js/Express backend, MongoDB data management and Python-based detection logic.</p>
+              <p class="stack">React.js, Node.js, Express, MongoDB, Python</p>
+              <div class="project-links">
+                <a href="rtsd.html"><i class="bi bi-file-text"></i> Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="business dashboard">
+            <img loading="lazy" src="assets/img/B4.png" alt="Billing vendor application screenshot">
+            <div class="project-content">
+              <div class="project-topline">
+                <span>Business Application</span>
+                <a target="_blank" rel="noopener" href="https://stately-mermaid-8ef18e.netlify.app">Live Demo</a>
+              </div>
+              <h3>Billing Vendor Application</h3>
+              <p class="value-prop">A vendor billing tool for invoices, payments and transaction records.</p>
+              <dl>
+                <dt>Problem</dt>
+                <dd>Vendors need a reliable way to manage billing operations and reduce mistakes in transaction handling.</dd>
+                <dt>Solution</dt>
+                <dd>Built a web app to generate, track and manage invoices, payments and financial records from one interface.</dd>
+              </dl>
+              <div class="feature-list">
+                <span>Invoice management</span><span>Payment tracking</span><span>Transaction records</span><span>Vendor workflow</span>
+              </div>
+              <p class="implementation"><strong>Technical implementation:</strong> Responsive web application focused on billing operations, structured records and clear data entry flows.</p>
+              <p class="stack">HTML, CSS, JavaScript, Bootstrap</p>
+              <div class="project-links">
+                <a target="_blank" rel="noopener" href="https://stately-mermaid-8ef18e.netlify.app"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                <a href="project-details-3.html"><i class="bi bi-file-text"></i> Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="business dashboard">
+            <img loading="lazy" src="assets/img/Employee_1.png" alt="Employee payroll management system screenshot">
+            <div class="project-content">
+              <div class="project-topline">
+                <span>Payroll System</span>
+                <a target="_blank" rel="noopener" href="https://github.com/PramodY2802/employeeSystem">GitHub</a>
+              </div>
+              <h3>Employee Payroll Management System</h3>
+              <p class="value-prop">A payroll management project for employee profiles, tax information and pay-bill calculations.</p>
+              <dl>
+                <dt>Problem</dt>
+                <dd>Manual payroll handling increases the risk of calculation errors and scattered employee records.</dd>
+                <dt>Solution</dt>
+                <dd>Developed a system to manage employee profiles, payroll details, tax information and payroll calculation workflows.</dd>
+              </dl>
+              <div class="feature-list">
+                <span>Employee profiles</span><span>Tax details</span><span>Payroll records</span><span>Error reduction</span>
+              </div>
+              <p class="implementation"><strong>Technical implementation:</strong> Java-based business workflow project centered on structured employee and payroll data management.</p>
+              <p class="stack">Java, Database Concepts, Business Logic</p>
+              <div class="project-links">
+                <a target="_blank" rel="noopener" href="https://github.com/PramodY2802/employeeSystem"><i class="bi bi-github"></i> GitHub</a>
+                <a href="project-detail-2.html"><i class="bi bi-file-text"></i> Details</a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
+    </section>
 
-      </div> -->
-    <!-- </section>End Testimonials Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Get In Touch</h2>
-          <br>
+    <section id="services" class="section-block section-muted">
+      <div class="container-xl">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>What I can build for you</h2>
+          <p>Focused development support for founders, small businesses and teams that need dependable web applications.</p>
         </div>
+        <div class="service-grid">
+          <article><i class="bi bi-layers"></i><h3>Full-Stack Web Applications</h3><p>Custom frontend and backend applications built around your business requirements, workflows and data.</p></article>
+          <article><i class="bi bi-rocket-takeoff"></i><h3>SaaS Applications</h3><p>Scalable SaaS products with authentication, dashboards, APIs and product-ready user flows.</p></article>
+          <article><i class="bi bi-speedometer2"></i><h3>Admin Dashboards</h3><p>Dashboards for analytics, role-based access, operational views and internal business workflows.</p></article>
+          <article><i class="bi bi-mortarboard"></i><h3>LMS / Education Platforms</h3><p>Learning platforms with courses, users, assessments, progress tracking and administration.</p></article>
+          <article><i class="bi bi-hdd-network"></i><h3>API & Backend Development</h3><p>Secure REST APIs, database architecture and backend systems for web and mobile products.</p></article>
+          <article><i class="bi bi-tools"></i><h3>Existing App Improvements</h3><p>Bug fixing, performance improvements, feature development, UI modernization and deployment support.</p></article>
+        </div>
+      </div>
+    </section>
 
-        <div class="row">
+    <section id="skills" class="section-block">
+      <div class="container-xl">
+        <div class="section-heading compact">
+          <p class="eyebrow">Tech Stack</p>
+          <h2>Technologies I use to deliver projects</h2>
+        </div>
+        <div class="stack-grid">
+          <div><h3>Frontend</h3><p>React.js, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS</p></div>
+          <div><h3>Backend</h3><p>Java, Spring Boot, Node.js, Express.js, REST APIs, Hibernate</p></div>
+          <div><h3>Database</h3><p>MySQL, MongoDB, SQL</p></div>
+          <div><h3>Tools & Delivery</h3><p>Git, GitHub, Vercel, Netlify, responsive design, API testing and deployment workflows</p></div>
+        </div>
+      </div>
+    </section>
 
-          <div class="col-lg-4 col-md-4">
-            <div class="contact-about">
-              <h3>Pramod Yadav</h3>
-              <p>Hello,<br>
-              If You Want TO Contact With Me Then Use Following Social Media , Links ,Or Using Contact Number (11Am-6PM)</p>
-              <div class="social-links">
-
-        
-
-              
-                <a href="https://www.facebook.com/profile.php?id=100033738067307" class="facebook"><i class="bi bi-facebook"></i></a>
-
-                <a href="https://www.instagram.com/" class="instagram"><i class="bi bi-instagram"></i></a>
-              
-                <a href="https://www.linkedin.com/in/pramod-yadav-620808202?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="bi bi-linkedin"></i></a>
-             
+    <section id="about" class="section-block section-muted">
+      <div class="container-xl">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <div class="about-photo-card">
+              <img loading="lazy" class="about-photo" src="assets/img/me.jpg" alt="Pramod Yadav, freelance full-stack developer">
+              <div class="about-photo-caption">
+                <strong>Pramod Yadav</strong>
+                <span>Freelance Full-Stack Developer</span>
               </div>
             </div>
           </div>
-
-          <div class="col-lg-3 col-md-4">
-            <div class="info">
-              <div class="d-flex align-items-center">
-                <i class="bi bi-geo-alt"></i>
-                <p>Near Deccan Bus stop<br> Pune</p>
-              </div>
-
-              <div class="d-flex align-items-center mt-4">
-                <i class="bi bi-envelope"></i>
-                <p>pramodyadav3142@gmail.com</p>
-              </div>
-
-              <div class="d-flex align-items-center mt-4">
-                <i class="bi bi-phone"></i>
-                <p>+918767099725</p>
-              </div>
-
+          <div class="col-lg-7">
+            <p class="eyebrow">About</p>
+            <h2>I build practical software that helps clients run better workflows.</h2>
+            <p>I am Pramod Yadav, a full-stack developer with hands-on experience across Java full stack and modern web development. My work includes LMS platforms, billing and finance applications, AI-assisted web systems, dashboards and backend-driven business tools.</p>
+            <p>I focus on clear requirements, maintainable implementation, responsive interfaces and reliable delivery. The goal is simple: build software that solves the business problem and is easy to use after launch.</p>
+            <div class="about-actions">
+              <a class="btn btn-primary-custom scrollto" href="#contact"><i class="bi bi-chat-dots"></i> Discuss Your Project</a>
+              <a class="btn btn-secondary-custom" target="_blank" rel="noopener" href="https://github.com/PramodY2802"><i class="bi bi-github"></i> View GitHub</a>
             </div>
           </div>
-
-<div class="col-lg-5 col-md-8">
-  <form id="contactForm" class="php-email-form">
-    <div class="form-group">
-      <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-    </div>
-    <div class="form-group mt-3">
-      <input type="email" name="email" class="form-control" placeholder="Your Email" required>
-    </div>
-    <div class="form-group mt-3">
-      <input type="text" name="subject" class="form-control" placeholder="Subject" required>
-    </div>
-    <div class="form-group mt-3">
-      <textarea name="message" class="form-control" rows="5" placeholder="Message" required></textarea>
-    </div>
-    <div class="text-center mt-3">
-      <button type="submit">Send Message</button>
-    </div>
-  </form>
-</div>
-
-<!-- SweetAlert2 -->
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-<script>
-  const form = document.getElementById("contactForm");
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-
-    const formData = new FormData(form);
-    const data = {
-      name: formData.get("name"),
-      email: formData.get("email"),
-      subject: formData.get("subject"),
-      message: formData.get("message")
-    };
-
-    try {
-      const res = await fetch("http://localhost:5001/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data)
-      });
-
-      const result = await res.json();
-
-      if (res.ok) {
-        Swal.fire({
-          icon: 'success',
-          title: 'Message Sent!',
-          text: result.message,
-          confirmButtonColor: '#3085d6'
-        });
-        form.reset();
-      } else {
-        Swal.fire({
-          icon: 'error',
-          title: 'Oops!',
-          text: result.message || "Something went wrong",
-          confirmButtonColor: '#d33'
-        });
-      }
-    } catch (error) {
-      Swal.fire({
-        icon: 'error',
-        title: 'Network Error',
-        text: "Please check your connection.",
-        confirmButtonColor: '#d33'
-      });
-    }
-  });
-</script>
-
         </div>
-
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>Pramod Yadav</span></strong>. All Rights Reserved
+    <section id="process" class="section-block">
+      <div class="container-xl">
+        <div class="section-heading compact">
+          <p class="eyebrow">Process</p>
+          <h2>How I work</h2>
+        </div>
+        <div class="process-grid">
+          <article><span>1</span><h3>Understand</h3><p>Understand your requirements, users and business problem before writing code.</p></article>
+          <article><span>2</span><h3>Plan</h3><p>Define the architecture, technology choices, data model and implementation approach.</p></article>
+          <article><span>3</span><h3>Build</h3><p>Develop the application with clean, maintainable code and responsive interfaces.</p></article>
+          <article><span>4</span><h3>Deliver</h3><p>Test, deploy, refine from feedback and prepare the project for real use.</p></article>
+        </div>
       </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-html-bootstrap-template-lonely/ -->
-        Designed by <a href="">Pramod Yadav</a>
+    </section>
+
+    <section class="cta-band" aria-label="Freelance call to action">
+      <div class="container-xl d-lg-flex align-items-center justify-content-between gap-4">
+        <div>
+          <p class="eyebrow">Available for freelance projects</p>
+          <h2>Need a web app, dashboard, LMS or backend system?</h2>
+          <p>Send a short brief and I will help you turn the idea into a clear build plan.</p>
+        </div>
+        <a class="btn btn-light-custom scrollto" href="#contact"><i class="bi bi-send"></i> Start a Project</a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-block">
+      <div class="container-xl">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Have a project in mind?</h2>
+          <p>Tell me what you are building and what you need help with. I will reply with next steps.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="contact-card">
+              <h3>Let's work together</h3>
+              <p>Best for SaaS products, dashboards, LMS platforms, APIs, finance/billing tools and business workflow applications.</p>
+              <a href="mailto:pramodyadav3142@gmail.com"><i class="bi bi-envelope"></i> pramodyadav3142@gmail.com</a>
+              <a href="tel:+918767099725"><i class="bi bi-phone"></i> +91 87670 99725</a>
+              <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/pramod-yadav-620808202"><i class="bi bi-linkedin"></i> LinkedIn</a>
+              <a target="_blank" rel="noopener" href="https://github.com/PramodY2802"><i class="bi bi-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <form id="contactForm" class="contact-form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" required autocomplete="name">
+                </div>
+                <div class="col-md-6">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required autocomplete="email">
+                </div>
+                <div class="col-12">
+                  <label for="projectType">Project Type</label>
+                  <select id="projectType" name="projectType" required>
+                    <option value="">Select a project type</option>
+                    <option>Full-Stack Web Application</option>
+                    <option>SaaS Application</option>
+                    <option>Admin Dashboard</option>
+                    <option>LMS / Education Platform</option>
+                    <option>API / Backend Development</option>
+                    <option>Existing Application Improvement</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" rows="5" required placeholder="Briefly describe your project, goals, timeline or current challenge."></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap gap-3 align-items-center">
+                  <button class="btn btn-primary-custom" type="submit"><i class="bi bi-send"></i> Send Inquiry</button>
+                  <p class="form-note">This opens your email app with the inquiry filled in.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl d-md-flex justify-content-between align-items-center">
+      <p>© 2026 Pramod Yadav. Full-Stack Developer.</p>
+      <div>
+        <a class="scrollto" href="#portfolio">Projects</a>
+        <a class="scrollto" href="#services">Services</a>
+        <a class="scrollto" href="#contact">Hire Me</a>
       </div>
     </div>
-  </footer><!-- End  Footer -->
+  </footer>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script>
+    const filterButtons = document.querySelectorAll('#portfolio-flters li');
+    const projectCards = document.querySelectorAll('.project-card');
 
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach((item) => item.classList.remove('filter-active'));
+        button.classList.add('filter-active');
+        const filter = button.dataset.filter;
+        projectCards.forEach((card) => {
+          const show = filter === '*' || card.dataset.category.includes(filter);
+          card.hidden = !show;
+        });
+      });
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const projectType = form.projectType.value.trim();
+      const message = form.message.value.trim();
+      const subject = encodeURIComponent(`Project inquiry: ${projectType}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nProject Type: ${projectType}\n\nMessage:\n${message}`);
+      window.location.href = `mailto:pramodyadav3142@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
 </body>
 
 </html>
+
+
+

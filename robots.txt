@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://pramod-potfolio.vercel.app/sitemap.xml
