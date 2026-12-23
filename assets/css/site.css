@@ -261,3 +261,61 @@ footer a { padding-block: 8px; }
   .about .wrap, .contact .wrap { grid-template-columns: minmax(0, 1fr); }
   .about figure { max-width: 440px; }
 }
+
+/* Project pages */
+.job.still { height: auto; }
+.job.still h1 { font-size: clamp(2.4rem, 4vw, 4.2rem); line-height: 1; letter-spacing: -.045em; }
+.job.inv h1, .case.inv h1 { color: var(--white); }
+.case { position: relative; overflow: hidden; color: var(--navy); background: var(--c); }
+.case.inv { color: var(--white); }
+.case .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 64px); align-items: center; min-height: min(100svh, 860px); padding-top: 76px; }
+.case h1 { font-size: clamp(2.6rem, 5.4vw, 5.2rem); line-height: 1; letter-spacing: -.045em; }
+.case .say { margin-top: 24px; font-size: clamp(1.15rem, 1.5vw, 1.375rem); line-height: 1.5; }
+.case .actions { align-items: center; gap: 22px; }
+.case-pic { width: 128%; perspective: 1600px; }
+.case-pic .win { transform: rotateY(-14deg) rotateX(5deg) rotate(1.5deg); transform-origin: 0 50%; transition: transform .8s var(--out); }
+.case-pic:hover .win { transform: rotateY(-7deg) rotateX(2deg); }
+.case-pic .win img, .shots .win img { aspect-ratio: auto; }
+.story { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 7vw, 110px); }
+.story h2 { font-size: clamp(1.9rem, 3.2vw, 2.9rem); }
+.story p { margin-top: 20px; font-size: 1.25rem; max-width: 36rem; }
+.feats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(36px, 7vw, 110px); margin-top: clamp(48px, 6vw, 88px); }
+.feats li { padding-block: 26px; border-top: 2px solid #0b1b3f1f; }
+.feats p { margin-top: 6px; max-width: 34rem; }
+.gallery { background: var(--ice); overflow: hidden; }
+.sample { margin-top: 16px; }
+.shots { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(36px, 5vw, 76px) clamp(20px, 3vw, 44px); margin-top: clamp(36px, 5vw, 68px); align-items: start; }
+.shots figure { grid-column: span 7; }
+.shots figure:nth-child(4n + 2) { grid-column: span 5; margin-top: clamp(0px, 12vw, 180px); }
+.shots figure:nth-child(4n + 3) { grid-column: span 5; }
+.shots figure:nth-child(4n) { grid-column: span 7; }
+.shots figure:nth-child(3):last-child { grid-column: 3 / span 9; }
+.shots.one figure { grid-column: 1 / -1; }
+.shots .win { box-shadow: 0 24px 50px -24px #04103566; }
+.shots figcaption { margin-top: 16px; font-weight: 600; color: var(--navy); }
+.facts { color: var(--white); background: var(--navy); }
+.facts h2 { color: var(--white); }
+.facts .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 110px); align-items: start; }
+.facts dl > div { padding-block: 20px; border-top: 2px solid #ffffff2e; }
+.facts dt { color: #cdd8f5; }
+.facts dd { margin-top: 4px; font-size: 1.25rem; font-weight: 600; }
+.facts dd a { display: inline-block; padding-block: 6px; }
+.next { display: block; color: var(--navy); background: var(--marigold); text-decoration: none; }
+.next .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 24px; align-items: center; padding-block: clamp(40px, 5vw, 72px); }
+.next strong { grid-row: 2; font: 700 clamp(2rem, 4.6vw, 4rem)/1.05 var(--heading); letter-spacing: -.04em; }
+.next svg { grid-row: 2; width: clamp(36px, 5vw, 64px); height: auto; transition: transform .4s var(--spring); }
+.next:hover svg { transform: translateX(14px); }
+.next:focus-visible { outline-offset: -6px; }
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  .case-pic { animation: tilt .9s var(--out) both; }
+}
+@keyframes tilt { from { transform: translateX(30%) rotate(6deg); } }
+@media (max-width: 899px) {
+  .job.still .copy { padding-top: 116px; }
+  .case .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; padding-block: 116px 0; }
+  .case-pic { width: 112%; margin-bottom: -28px; }
+  .story, .feats, .facts .wrap { grid-template-columns: minmax(0, 1fr); }
+  .shots figure:nth-child(n) { grid-column: 1 / -1; margin-top: 0; }
+}
+.top.on-light { color: var(--navy); }
+.keep { white-space: nowrap; }
