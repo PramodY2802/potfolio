@@ -20,7 +20,7 @@
 
   // Hero layers follow the pointer a little
   const stage = $('.stage');
-  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  if (stage && matchMedia('(hover: hover) and (pointer: fine)').matches) {
     $('.hero').addEventListener('pointermove', (e) => {
       if (calm.matches) return;
       stage.style.setProperty('--x', (e.clientX / innerWidth - 0.5).toFixed(3) * 2);
@@ -72,8 +72,10 @@
     new ResizeObserver(fit).observe(scene);
     let held = null;
     tabs.forEach((t, i) => t.addEventListener('click', () => { held = scrollY; show(i); }));
+    const still = el.classList.contains('still');
     return {
       scroll() {
+        if (still) return;
         const r = el.getBoundingClientRect();
         if (r.bottom < 0 || r.top > innerHeight) return;
         const p = wide.matches
@@ -93,8 +95,9 @@
 
   // The path between the four steps draws itself
   const trail = $('.trail'), ink = $('.ink'), steps = $$('.trail li');
-  ink.style.strokeDasharray = 1;
+  if (ink) ink.style.strokeDasharray = 1;
   const draw = () => {
+    if (!trail) return;
     const r = trail.getBoundingClientRect();
     const p = calm.matches ? 1 : Math.min(1, Math.max(0, (innerHeight * 0.86 - r.top) / (innerHeight * (wide.matches ? 0.5 : 0.2) + (wide.matches ? 0 : r.height * 0.9))));
     ink.style.strokeDashoffset = 1 - p;
@@ -102,7 +105,7 @@
   };
 
   const links = $$('.nav a[href^="#"]:not(.btn)');
-  const parts = [...links.map((a) => $(a.hash)), $('#contact')];
+  const parts = links.length ? [...links.map((a) => $(a.hash)), $('#contact')] : [];
   let queued = false;
   const frame = () => {
     queued = false;
@@ -122,8 +125,28 @@
   }, { rootMargin: '0px 0px -8% 0px' });
   $$('[data-r]').forEach((el) => seen.observe(el));
 
+  // A project's scene on the home page grows into the top of its own page
+  const named = (url) => {
+    const file = url && new URL(url).pathname.split('/').pop().replace(/\.html$/, '');
+    return file && ($(`main[data-case="${file}"] .scene`) || $(`.job a[href="${file}.html"]`)?.closest('.job').querySelector('.scene'));
+  };
+  const name = (e, url) => {
+    const el = e.viewTransition && !calm.matches && named(url);
+    if (!el) return;
+    el.style.viewTransitionName = 'project';
+    e.viewTransition.finished.finally(() => { el.style.viewTransitionName = ''; });
+  };
+  addEventListener('pageswap', (e) => {
+    const to = e.activation?.entry?.url;
+    name(e, $('main[data-case]') ? location.href : to);
+  });
+  addEventListener('pagereveal', (e) => {
+    const from = window.navigation?.activation?.from?.url;
+    name(e, $('main[data-case]') ? location.href : from);
+  });
+
   // Contact form: opens the visitor's email app until the form service is connected
-  $('form').addEventListener('submit', (e) => {
+  $('form')?.addEventListener('submit', (e) => {
     e.preventDefault();
     const f = e.currentTarget.elements;
     const body = `${f.message.value.trim()}\n\n${f.name.value.trim()}\n${f.email.value.trim()}`;

@@ -1,7 +1,15 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://pramod-potfolio.vercel.app/</loc>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://pramod-potfolio.vercel.app/</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/autopulse.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/finance-master.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/ailms.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/social-agent-ai.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/rtsd.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/financeapp.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/project-details-3.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/project-detail-2.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/project-details-1.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/project-details-4.html</loc></url>
+  <url><loc>https://pramod-potfolio.vercel.app/project-details.html</loc></url>
 </urlset>
