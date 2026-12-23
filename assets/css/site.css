@@ -94,7 +94,7 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -.015em; }
 @keyframes up { from { transform: translateY(.45em) rotate(2deg); } }
 @keyframes grow { from { transform: scale(.4); } }
 @keyframes rise { from { transform: translateY(110%) rotate(5deg); } }
-@keyframes sit { from { transform: translateY(-105%); } }
+@keyframes sit { from { transform: translateY(-150%); } }
 @keyframes fromleft { from { transform: translateX(-85%) rotate(-14deg) scale(.7); } }
 @keyframes fromright { from { transform: translateX(95%) rotate(14deg) scale(.7); } }
 
