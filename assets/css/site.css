@@ -220,6 +220,11 @@ footer a { padding-block: 8px; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 
+/* On a phone the text is above the scene, so Pramod comes up from below it */
+@media (max-width: 899px) and (prefers-reduced-motion: no-preference) {
+  .me .in { animation-name: risefull; animation-delay: .3s; }
+}
+@keyframes risefull { from { transform: translateY(150%); } }
 @media (max-width: 899px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 0; }
   .hero-text { padding-block: 44px 8px; }
