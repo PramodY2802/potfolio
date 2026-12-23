@@ -1,430 +1,211 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Pramod Yadav | Freelance Full-Stack Developer</title>
-  <meta name="description" content="Pramod Yadav is a freelance full-stack developer building production-ready web applications, SaaS platforms, dashboards, LMS systems, APIs and business solutions with React, Node.js, Java and databases.">
-  <meta name="keywords" content="Full Stack Developer, Freelance Developer, React Developer, Node.js Developer, Java Developer, SaaS Development, Web Application Development, LMS Development, Admin Dashboard Developer">
-  <meta name="author" content="Pramod Yadav">
-  <meta property="og:title" content="Pramod Yadav | Freelance Full-Stack Developer">
-  <meta property="og:description" content="Production-ready web applications, SaaS platforms, dashboards, LMS systems, APIs and business solutions.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://pramod-potfolio.vercel.app/">
-  <meta property="og:image" content="https://pramod-potfolio.vercel.app/assets/img/lms2.png">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pramod Yadav | Freelance full-stack developer in Pune</title>
+  <meta name="description" content="Pramod Yadav is a freelance full-stack developer in Pune who builds web apps, dashboards and business software for small businesses and founders.">
+  <meta name="theme-color" content="#1F5FFF">
   <link rel="canonical" href="https://pramod-potfolio.vercel.app/">
-
-  <link href="assets/img/logo.jpg" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/js/site.js" defer></script>
 </head>
-
 <body>
-  <header id="header" class="site-header fixed-top">
-    <div class="container-xl d-flex align-items-center justify-content-between">
-      <a class="brand" href="#hero" aria-label="Pramod Yadav home">Pramod Yadav</a>
-      <nav id="navbar" class="navbar" aria-label="Primary navigation">
-        <ul>
-          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="#portfolio">Projects</a></li>
-          <li><a class="nav-link scrollto" href="#services">Services</a></li>
-          <li><a class="nav-link scrollto" href="#about">About</a></li>
-          <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
-          <li><a class="nav-cta scrollto" href="#contact">Hire Me</a></li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle" aria-label="Toggle navigation"></i>
+  <a class="skip" href="#work">Skip to my work</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="#home">Pramod Yadav</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#how">How I work</a>
+        <a href="#about">About</a>
+        <a class="btn" href="#contact">Start a project</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section id="hero" class="hero-section">
-      <div class="container-xl">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-7">
-            <p class="eyebrow">Freelance Full-Stack Developer</p>
-            <h1>Building scalable web applications for real business workflows.</h1>
-            <p class="hero-copy">I build modern, production-ready web applications, SaaS platforms, admin dashboards, LMS systems, REST APIs and custom business tools using React, Node.js, Java, Spring Boot, MySQL and MongoDB.</p>
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="btn btn-primary-custom scrollto" href="#contact"><i class="bi bi-send"></i> Hire Me</a>
-              <a class="btn btn-secondary-custom scrollto" href="#portfolio"><i class="bi bi-window-stack"></i> View Projects</a>
-              <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1SBxWADReL5oszUyOzYXLXSaHsvGRXT7r/view?usp=sharing"><i class="bi bi-download"></i> Download Resume</a>
-            </div>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1><span style="--i:0">I</span> <span style="--i:1">build</span> <span style="--i:2">the</span> <span style="--i:3">software</span> <span style="--i:4">your</span> <span style="--i:5">business</span> <span style="--i:6">runs</span> <span style="--i:7">on.</span></h1>
+          <p>I am Pramod, a full-stack developer in Pune. I make web apps, dashboards and tools for small businesses and founders.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Start a project <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg></a>
+            <a class="btn line" href="#work">See my work</a>
           </div>
-          <div class="col-lg-5">
-            <div class="hero-panel" aria-label="Project capability summary">
-              <div>
-                <span class="panel-label">Project Focus</span>
-                <strong>Full-stack builds from UI to database</strong>
-              </div>
-              <ul>
-                <li><i class="bi bi-check2-circle"></i> Authentication, roles and dashboards</li>
-                <li><i class="bi bi-check2-circle"></i> REST APIs and database-backed workflows</li>
-                <li><i class="bi bi-check2-circle"></i> Responsive interfaces for desktop and mobile</li>
-                <li><i class="bi bi-check2-circle"></i> Deployment-ready project delivery</li>
-              </ul>
-            </div>
-          </div>
+        </div>
+        <div class="stage">
+          <div class="layer move sun"></div>
+          <div class="layer move w3"><div class="in"><div class="win"><img src="assets/media/lms2-s.webp" width="640" height="400" alt=""></div></div></div>
+          <div class="layer move w4"><div class="in"><div class="win"><img src="assets/media/ap-rem-s.webp" width="640" height="400" alt=""></div></div></div>
+          <div class="layer move w1"><div class="in"><div class="win"><img src="assets/media/ap-serv.webp" width="1200" height="750" alt=""></div></div></div>
+          <div class="layer move me"><div class="in"><img src="assets/media/pramod-sitting.webp" width="864" height="1080" fetchpriority="high" alt="Pramod Yadav in a navy kurta, smiling, sitting on top of screens from apps he built"></div></div>
+          <div class="layer move w2"><div class="in"><div class="win dim"><img src="assets/media/fm-dash.webp" width="1200" height="750" alt=""></div></div></div>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Credibility links">
-      <div class="container-xl trust-grid">
-        <a target="_blank" rel="noopener" href="https://github.com/PramodY2802"><i class="bi bi-github"></i> GitHub Projects</a>
-        <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/pramod-yadav-620808202"><i class="bi bi-linkedin"></i> LinkedIn Profile</a>
-        <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1SBxWADReL5oszUyOzYXLXSaHsvGRXT7r/view?usp=sharing"><i class="bi bi-file-earmark-text"></i> Resume</a>
-        <a class="scrollto" href="#contact"><i class="bi bi-envelope"></i> Start a Project</a>
+    <section id="work" class="light">
+      <div class="wrap intro">
+        <h2 data-r>Selected work</h2>
+        <p data-r style="--d:1">Three apps, shown with their real screens. AutoPulse and Finance Master are filled with sample data.</p>
       </div>
-    </section>
-
-    <section id="portfolio" class="portfolio section-block">
-      <div class="container-xl">
-        <div class="section-heading">
-          <p class="eyebrow">Featured Work</p>
-          <h2>Projects that show how I build business applications</h2>
-          <p>Selected from the existing portfolio because they demonstrate full-stack development, dashboards, APIs, databases, LMS workflows or real operational use cases.</p>
+    <article class="job light" style="--c:#c0d0ff">
+      <div class="pin">
+        <div class="copy wrap"><div>
+          <h3>AutoPulse</h3>
+          <p class="say">A garage gets its customers, vehicles, service history and bills in one place. Reminders make sure the next service is not forgotten.</p>
+          <div class="tabs" role="group" aria-label="Screens of AutoPulse">
+            <button type="button" aria-pressed="true">A clear bill for every service</button>
+            <button type="button" aria-pressed="false">Reminders for what is due today</button>
+            <button type="button" aria-pressed="false">Full history for each vehicle</button>
+          </div>
+          <div class="actions"><a class="btn dark" href="https://github.com/PramodY2802/serveefleet_frontend">See the code <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg></a></div>
+        </div></div>
+        <div class="scene" data-corners='{"wide":[[0.528,0.26111],[0.8295,0.23188],[0.84086,0.53456],[0.54541,0.58874]],"tall":[[0.29199,0.26747],[0.74424,0.23212],[0.7613,0.59826],[0.31812,0.6638]]}'>
+          <picture><source media="(min-width: 900px)" srcset="assets/media/autopulse-1600.webp 1600w, assets/media/autopulse-2400.webp 2400w" sizes="max(100vw, 160vh)"><img src="assets/media/autopulse-phone.webp" width="1600" height="1240" loading="lazy" alt="Laptop with an AutoPulse bill on its screen, next to two tyres and a spanner"></picture>
+          <div class="screens">
+            <img class=show src="assets/media/ap-bill.webp" width="1200" height="750" loading="lazy" alt="AutoPulse bill with items, rates and a total of 6,630 rupees, in sample data">
+            <img src="assets/media/ap-rem.webp" width="1200" height="750" loading="lazy" alt="AutoPulse reminders page with two due today and one overdue, in sample data">
+            <img src="assets/media/ap-serv.webp" width="1200" height="750" loading="lazy" alt="AutoPulse service history of one vehicle with odometer and next service date, in sample data">
+          </div>
         </div>
-
-        <ul id="portfolio-flters" class="project-filters" aria-label="Project filters">
-          <li class="filter-active" data-filter="*">All</li>
-          <li data-filter="fullstack">Full-Stack</li>
-          <li data-filter="lms">LMS</li>
-          <li data-filter="dashboard">Dashboard</li>
-          <li data-filter="business">Business Apps</li>
-          <li data-filter="ai">AI</li>
+      </div>
+    </article>
+    <article class="job flip" style="--c:#ffa21a">
+      <div class="pin">
+        <div class="copy wrap"><div>
+          <h3>Finance Master</h3>
+          <p class="say">Income and expenses go in once. The dashboard then shows what came in, what went out and where the money is going.</p>
+          <div class="tabs" role="group" aria-label="Screens of Finance Master">
+            <button type="button" aria-pressed="true">The month at a glance</button>
+            <button type="button" aria-pressed="false">Every expense, by category</button>
+            <button type="button" aria-pressed="false">Every payment that came in</button>
+          </div>
+          <div class="actions"><a class="btn dark" href="https://github.com/PramodY2802/finance-master">See the code <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg></a></div>
+        </div></div>
+        <div class="scene" data-corners='{"wide":[[0.16383,0.23201],[0.46542,0.26071],[0.44841,0.58819],[0.1528,0.53498]],"tall":[[0.24575,0.23227],[0.69813,0.26699],[0.67261,0.66314],[0.2292,0.59877]]}'>
+          <picture><source media="(min-width: 900px)" srcset="assets/media/finance-1600.webp 1600w, assets/media/finance-2400.webp 2400w" sizes="max(100vw, 160vh)"><img src="assets/media/finance-phone.webp" width="1600" height="1240" loading="lazy" alt="Laptop with the Finance Master dashboard on its screen, next to stacks of coins"></picture>
+          <div class="screens">
+            <img class=show src="assets/media/fm-dash.webp" width="1200" height="750" loading="lazy" alt="Finance Master dashboard with balance, income, expenses and two charts, in sample data">
+            <img src="assets/media/fm-expenses.webp" width="1200" height="750" loading="lazy" alt="Finance Master list of expenses with categories, in sample data">
+            <img src="assets/media/fm-incomes.webp" width="1200" height="750" loading="lazy" alt="Finance Master list of income entries, in sample data">
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="job inv" style="--c:#1746ff">
+      <div class="pin">
+        <div class="copy wrap"><div>
+          <h3>Learning management system</h3>
+          <p class="say">A training institute runs its programs, batches, assignments, attendance and tests from one login for each role.</p>
+          <div class="tabs" role="group" aria-label="Screens of Learning management system">
+            <button type="button" aria-pressed="true">Admins manage people and batches</button>
+            <button type="button" aria-pressed="false">Students find videos and notes</button>
+            <button type="button" aria-pressed="false">Teachers create tests</button>
+          </div>
+          <div class="actions"><a class="btn" href="https://ktpt-lms.in/">Open the live site <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg></a><a class="link" href="ailms.html">Project details</a></div>
+        </div></div>
+        <div class="scene" data-corners='{"wide":[[0.528,0.26111],[0.8295,0.23188],[0.84086,0.53456],[0.54541,0.58874]],"tall":[[0.29199,0.26747],[0.74424,0.23212],[0.7613,0.59826],[0.31812,0.6638]]}'>
+          <picture><source media="(min-width: 900px)" srcset="assets/media/lms-1600.webp 1600w, assets/media/lms-2400.webp 2400w" sizes="max(100vw, 160vh)"><img src="assets/media/lms-phone.webp" width="1600" height="1240" loading="lazy" alt="Laptop with the LMS admin dashboard on its screen, next to three books and a pencil"></picture>
+          <div class="screens">
+            <img class=show src="assets/media/lms2.webp" width="1200" height="750" loading="lazy" alt="LMS admin dashboard with user, program and batch management">
+            <img src="assets/media/lms18.webp" width="1200" height="750" loading="lazy" alt="LMS page with a list of videos and notes for one batch">
+            <img src="assets/media/lms14.webp" width="1200" height="750" loading="lazy" alt="LMS form for creating a new test with questions and options">
+          </div>
+        </div>
+      </div>
+    </article>
+      <div class="wrap section more">
+        <h2 data-r>More projects</h2>
+        <ul style="margin-top:clamp(28px,4vw,52px)">
+          <li><a href="https://github.com/PramodY2802/daily-post"><strong>Social Agent AI</strong><span>Writes, schedules and publishes social media posts, and runs on your own server. Open source.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="rtsd.html" data-pic=assets/media/peek-arms.webp><strong>Real-time arms detection</strong><span>Watches a video feed, marks weapons it recognises and raises an alert.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="financeapp.html" data-pic=assets/media/peek-finapp.webp><strong>Finance App</strong><span>Tracks who paid, who owes and the balance for each customer.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="project-details-3.html" data-pic=assets/media/peek-billing.webp><strong>Billing vendor app</strong><span>Creates invoices and sends them as PDFs.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="project-detail-2.html" data-pic=assets/media/peek-payroll.webp><strong>Employee payroll</strong><span>A Java desktop program for employee records and pay slips.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
         </ul>
+      </div>
+    </section>
 
-        <div class="project-grid">
-          <article class="project-card" data-category="fullstack lms dashboard ai">
-            <img loading="lazy" src="assets/img/lms2.png" alt="AI-Driven LMS dashboard screenshot">
-            <div class="project-content">
-              <div class="project-topline">
-                <span>Full-Stack LMS</span>
-                <a target="_blank" rel="noopener" href="https://ktpt-lms.in/">Live Demo</a>
-              </div>
-              <h3>AI-Driven Learning Management System</h3>
-              <p class="value-prop">A learning platform built to improve course delivery, learner engagement and education administration.</p>
-              <dl>
-                <dt>Problem</dt>
-                <dd>Educators need a structured platform to deliver content, track learner progress and understand performance without manual reporting.</dd>
-                <dt>Solution</dt>
-                <dd>Built a web-based LMS with personalized course delivery, progress tracking and AI-based analytics for learning workflows.</dd>
-              </dl>
-              <div class="feature-list">
-                <span>Course delivery</span><span>Progress tracking</span><span>AI analytics</span><span>Educator metrics</span><span>Training workflows</span>
-              </div>
-              <p class="implementation"><strong>Technical implementation:</strong> Full-stack LMS architecture with application workflows for courses, users, analytics and administration.</p>
-              <p class="stack">Java, React.js, Spring Boot, MySQL, Bootstrap</p>
-              <div class="project-links">
-                <a target="_blank" rel="noopener" href="https://ktpt-lms.in/"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
-                <a href="ailms.html"><i class="bi bi-file-text"></i> Details</a>
-              </div>
-            </div>
-          </article>
+    <section class="section services light" id="services">
+      <div class="wrap">
+        <h2 data-r>What can I fix for you?</h2>
+        <ul class="serve">
+          <li data-r style="--d:0"><h3>Work lives in notebooks and chats</h3><p>I turn the way you already work into one web app, so orders, customers and records stop getting lost.</p><img src="assets/media/notebooks.webp" width="800" height="640" loading="lazy" alt="A stack of notebooks with sticky notes and a pencil"></li>
+          <li data-r style="--d:1"><h3>You cannot see how the business is doing</h3><p>A dashboard shows today’s numbers without anyone preparing a report.</p><img src="assets/media/chart.webp" width="800" height="640" loading="lazy" alt="A small bar chart with one tall yellow bar"></li>
+          <li data-r style="--d:0"><h3>Your tools do not talk to each other</h3><p>I connect payments, forms, sheets and messages, so nobody types the same thing twice.</p><img src="assets/media/plugs.webp" width="800" height="640" loading="lazy" alt="A plug and a socket about to connect"></li>
+          <li data-r style="--d:1"><h3>The software you have is slow or broken</h3><p>I find the cause, fix it and add the features you have been waiting for. You do not have to start again.</p><img src="assets/media/repair.webp" width="800" height="640" loading="lazy" alt="Two gears and a spanner"></li>
+        </ul>
+      </div>
+    </section>
 
-          <article class="project-card" data-category="fullstack business dashboard">
-            <img loading="lazy" src="assets/img/f1.png" alt="Finance app billing dashboard screenshot">
-            <div class="project-content">
-              <div class="project-topline">
-                <span>Finance Workflow</span>
-                <a target="_blank" rel="noopener" href="https://pyinnovaters.netlify.app/">Live Demo</a>
-              </div>
-              <h3>Finance App</h3>
-              <p class="value-prop">A billing and finance application for calculating bills, tracking expenses and generating invoices.</p>
-              <dl>
-                <dt>Problem</dt>
-                <dd>Financial workflows become slow and error-prone when bills, expenses, approvals and invoices are handled manually.</dd>
-                <dt>Solution</dt>
-                <dd>Developed a full-stack billing application with real-time calculations, invoice generation and manager workflow features.</dd>
-              </dl>
-              <div class="feature-list">
-                <span>Real-time billing</span><span>Expense tracking</span><span>Downloadable invoices</span><span>Approval alerts</span><span>Validation</span>
-              </div>
-              <p class="implementation"><strong>Technical implementation:</strong> React frontend with Node.js backend and MongoDB data storage, with validation and workflow-focused UI.</p>
-              <p class="stack">React.js, Node.js, Express, MongoDB, Bootstrap</p>
-              <div class="project-links">
-                <a target="_blank" rel="noopener" href="https://pyinnovaters.netlify.app/"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
-                <a href="financeapp.html"><i class="bi bi-file-text"></i> Details</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="fullstack ai dashboard">
-            <img loading="lazy" src="assets/img/s1.png" alt="Real-time arms detection application screenshot">
-            <div class="project-content">
-              <div class="project-topline">
-                <span>AI Security App</span>
-                <a href="rtsd.html">Case Study</a>
-              </div>
-              <h3>Real-Time Arms Detection</h3>
-              <p class="value-prop">A surveillance application using AI object detection to identify weapons and support faster threat response.</p>
-              <dl>
-                <dt>Problem</dt>
-                <dd>Security teams need real-time monitoring and quick alerts instead of reviewing footage after an incident.</dd>
-                <dt>Solution</dt>
-                <dd>Created a full-stack interface around live video stream processing and AI-powered detection workflows.</dd>
-              </dl>
-              <div class="feature-list">
-                <span>Live stream processing</span><span>Object detection</span><span>Instant alerts</span><span>MongoDB records</span><span>Responsive UI</span>
-              </div>
-              <p class="implementation"><strong>Technical implementation:</strong> React interface, Node.js/Express backend, MongoDB data management and Python-based detection logic.</p>
-              <p class="stack">React.js, Node.js, Express, MongoDB, Python</p>
-              <div class="project-links">
-                <a href="rtsd.html"><i class="bi bi-file-text"></i> Details</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="business dashboard">
-            <img loading="lazy" src="assets/img/B4.png" alt="Billing vendor application screenshot">
-            <div class="project-content">
-              <div class="project-topline">
-                <span>Business Application</span>
-                <a target="_blank" rel="noopener" href="https://stately-mermaid-8ef18e.netlify.app">Live Demo</a>
-              </div>
-              <h3>Billing Vendor Application</h3>
-              <p class="value-prop">A vendor billing tool for invoices, payments and transaction records.</p>
-              <dl>
-                <dt>Problem</dt>
-                <dd>Vendors need a reliable way to manage billing operations and reduce mistakes in transaction handling.</dd>
-                <dt>Solution</dt>
-                <dd>Built a web app to generate, track and manage invoices, payments and financial records from one interface.</dd>
-              </dl>
-              <div class="feature-list">
-                <span>Invoice management</span><span>Payment tracking</span><span>Transaction records</span><span>Vendor workflow</span>
-              </div>
-              <p class="implementation"><strong>Technical implementation:</strong> Responsive web application focused on billing operations, structured records and clear data entry flows.</p>
-              <p class="stack">HTML, CSS, JavaScript, Bootstrap</p>
-              <div class="project-links">
-                <a target="_blank" rel="noopener" href="https://stately-mermaid-8ef18e.netlify.app"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
-                <a href="project-details-3.html"><i class="bi bi-file-text"></i> Details</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="business dashboard">
-            <img loading="lazy" src="assets/img/Employee_1.png" alt="Employee payroll management system screenshot">
-            <div class="project-content">
-              <div class="project-topline">
-                <span>Payroll System</span>
-                <a target="_blank" rel="noopener" href="https://github.com/PramodY2802/employeeSystem">GitHub</a>
-              </div>
-              <h3>Employee Payroll Management System</h3>
-              <p class="value-prop">A payroll management project for employee profiles, tax information and pay-bill calculations.</p>
-              <dl>
-                <dt>Problem</dt>
-                <dd>Manual payroll handling increases the risk of calculation errors and scattered employee records.</dd>
-                <dt>Solution</dt>
-                <dd>Developed a system to manage employee profiles, payroll details, tax information and payroll calculation workflows.</dd>
-              </dl>
-              <div class="feature-list">
-                <span>Employee profiles</span><span>Tax details</span><span>Payroll records</span><span>Error reduction</span>
-              </div>
-              <p class="implementation"><strong>Technical implementation:</strong> Java-based business workflow project centered on structured employee and payroll data management.</p>
-              <p class="stack">Java, Database Concepts, Business Logic</p>
-              <div class="project-links">
-                <a target="_blank" rel="noopener" href="https://github.com/PramodY2802/employeeSystem"><i class="bi bi-github"></i> GitHub</a>
-                <a href="project-detail-2.html"><i class="bi bi-file-text"></i> Details</a>
-              </div>
-            </div>
-          </article>
+    <section class="section how" id="how">
+      <div class="wrap">
+        <h2 data-r>From first message to launch</h2>
+        <div class="trail">
+          <svg viewBox="0 0 1000 102" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M8 12C140 12 120 90 262 90S390 12 516 12 640 90 770 90"/>
+            <path class="ink" pathLength="1" d="M8 12C140 12 120 90 262 90S390 12 516 12 640 90 770 90"/>
+          </svg>
+          <ol>
+            <li><h3>Tell me the problem</h3><p>Send a few lines on WhatsApp or with the form. No technical words needed.</p></li>
+            <li><h3>Agree on a plan</h3><p>You get a short written plan with what I will build, the cost and the dates.</p></li>
+            <li><h3>Try it early</h3><p>You use a working version while I build, and tell me what to change.</p></li>
+            <li><h3>Launch it</h3><p>I put it live, show your team how it works and fix what comes up.</p></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <section id="services" class="section-block section-muted">
-      <div class="container-xl">
-        <div class="section-heading">
-          <p class="eyebrow">Services</p>
-          <h2>What I can build for you</h2>
-          <p>Focused development support for founders, small businesses and teams that need dependable web applications.</p>
-        </div>
-        <div class="service-grid">
-          <article><i class="bi bi-layers"></i><h3>Full-Stack Web Applications</h3><p>Custom frontend and backend applications built around your business requirements, workflows and data.</p></article>
-          <article><i class="bi bi-rocket-takeoff"></i><h3>SaaS Applications</h3><p>Scalable SaaS products with authentication, dashboards, APIs and product-ready user flows.</p></article>
-          <article><i class="bi bi-speedometer2"></i><h3>Admin Dashboards</h3><p>Dashboards for analytics, role-based access, operational views and internal business workflows.</p></article>
-          <article><i class="bi bi-mortarboard"></i><h3>LMS / Education Platforms</h3><p>Learning platforms with courses, users, assessments, progress tracking and administration.</p></article>
-          <article><i class="bi bi-hdd-network"></i><h3>API & Backend Development</h3><p>Secure REST APIs, database architecture and backend systems for web and mobile products.</p></article>
-          <article><i class="bi bi-tools"></i><h3>Existing App Improvements</h3><p>Bug fixing, performance improvements, feature development, UI modernization and deployment support.</p></article>
+    <section class="section about light" id="about">
+      <div class="wrap">
+        <figure data-r><img src="assets/media/pramod-outdoors.webp" width="720" height="900" loading="lazy" alt="Pramod Yadav in an orange kurta, sitting outdoors on a tree-lined path"></figure>
+        <div class="copy">
+          <h2 data-r>Hi, I am Pramod</h2>
+          <p>I have worked as a software developer for two years, and I live in Pune.</p>
+          <p>I like the part where a messy daily task turns into a few clear screens. I would rather finish one useful thing for you than sell you a big system.</p>
+          <p>In 2026 I founded <a href="https://www.linkedin.com/company/kratvyn">Kratvyn</a>, where I build AI assistants, custom software and automation for small businesses.</p>
+          <p><a class="link" href="https://github.com/PramodY2802">See my code on GitHub</a></p>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section-block">
-      <div class="container-xl">
-        <div class="section-heading compact">
-          <p class="eyebrow">Tech Stack</p>
-          <h2>Technologies I use to deliver projects</h2>
-        </div>
-        <div class="stack-grid">
-          <div><h3>Frontend</h3><p>React.js, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS</p></div>
-          <div><h3>Backend</h3><p>Java, Spring Boot, Node.js, Express.js, REST APIs, Hibernate</p></div>
-          <div><h3>Database</h3><p>MySQL, MongoDB, SQL</p></div>
-          <div><h3>Tools & Delivery</h3><p>Git, GitHub, Vercel, Netlify, responsive design, API testing and deployment workflows</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section-block section-muted">
-      <div class="container-xl">
-        <div class="row g-5 align-items-center">
-          <div class="col-lg-5">
-            <div class="about-photo-card">
-              <img loading="lazy" class="about-photo" src="assets/img/me.jpg" alt="Pramod Yadav, freelance full-stack developer">
-              <div class="about-photo-caption">
-                <strong>Pramod Yadav</strong>
-                <span>Freelance Full-Stack Developer</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-7">
-            <p class="eyebrow">About</p>
-            <h2>I build practical software that helps clients run better workflows.</h2>
-            <p>I am Pramod Yadav, a full-stack developer with hands-on experience across Java full stack and modern web development. My work includes LMS platforms, billing and finance applications, AI-assisted web systems, dashboards and backend-driven business tools.</p>
-            <p>I focus on clear requirements, maintainable implementation, responsive interfaces and reliable delivery. The goal is simple: build software that solves the business problem and is easy to use after launch.</p>
-            <div class="about-actions">
-              <a class="btn btn-primary-custom scrollto" href="#contact"><i class="bi bi-chat-dots"></i> Discuss Your Project</a>
-              <a class="btn btn-secondary-custom" target="_blank" rel="noopener" href="https://github.com/PramodY2802"><i class="bi bi-github"></i> View GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="process" class="section-block">
-      <div class="container-xl">
-        <div class="section-heading compact">
-          <p class="eyebrow">Process</p>
-          <h2>How I work</h2>
-        </div>
-        <div class="process-grid">
-          <article><span>1</span><h3>Understand</h3><p>Understand your requirements, users and business problem before writing code.</p></article>
-          <article><span>2</span><h3>Plan</h3><p>Define the architecture, technology choices, data model and implementation approach.</p></article>
-          <article><span>3</span><h3>Build</h3><p>Develop the application with clean, maintainable code and responsive interfaces.</p></article>
-          <article><span>4</span><h3>Deliver</h3><p>Test, deploy, refine from feedback and prepare the project for real use.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-band" aria-label="Freelance call to action">
-      <div class="container-xl d-lg-flex align-items-center justify-content-between gap-4">
+    <section class="section contact" id="contact">
+      <div class="wrap">
         <div>
-          <p class="eyebrow">Available for freelance projects</p>
-          <h2>Need a web app, dashboard, LMS or backend system?</h2>
-          <p>Send a short brief and I will help you turn the idea into a clear build plan.</p>
+          <h2 data-r>What should we build?</h2>
+          <p class="lead">Tell me what takes too long today. I will reply with questions or a first idea.</p>
+          <ul class="ways">
+            <li><a href="https://wa.me/918767099725?text=Hi%20Pramod%2C%20I%20need%20help%20with%20a%20project%3A%20"><b>WhatsApp</b><span>+91 87670 99725</span></a></li>
+            <li><a href="mailto:pramodyadav3142@gmail.com"><b>Email</b><span>pramodyadav3142@gmail.com</span></a></li>
+            <li><a href="https://www.linkedin.com/in/pramod-yadav-620808202"><b>LinkedIn</b><span>pramod-yadav</span></a></li>
+          </ul>
         </div>
-        <a class="btn btn-light-custom scrollto" href="#contact"><i class="bi bi-send"></i> Start a Project</a>
-      </div>
-    </section>
-
-    <section id="contact" class="contact section-block">
-      <div class="container-xl">
-        <div class="section-heading">
-          <p class="eyebrow">Contact</p>
-          <h2>Have a project in mind?</h2>
-          <p>Tell me what you are building and what you need help with. I will reply with next steps.</p>
-        </div>
-        <div class="row g-4">
-          <div class="col-lg-5">
-            <div class="contact-card">
-              <h3>Let's work together</h3>
-              <p>Best for SaaS products, dashboards, LMS platforms, APIs, finance/billing tools and business workflow applications.</p>
-              <a href="mailto:pramodyadav3142@gmail.com"><i class="bi bi-envelope"></i> pramodyadav3142@gmail.com</a>
-              <a href="tel:+918767099725"><i class="bi bi-phone"></i> +91 87670 99725</a>
-              <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/pramod-yadav-620808202"><i class="bi bi-linkedin"></i> LinkedIn</a>
-              <a target="_blank" rel="noopener" href="https://github.com/PramodY2802"><i class="bi bi-github"></i> GitHub</a>
-            </div>
-          </div>
-          <div class="col-lg-7">
-            <form id="contactForm" class="contact-form">
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="name">Name</label>
-                  <input id="name" name="name" type="text" required autocomplete="name">
-                </div>
-                <div class="col-md-6">
-                  <label for="email">Email</label>
-                  <input id="email" name="email" type="email" required autocomplete="email">
-                </div>
-                <div class="col-12">
-                  <label for="projectType">Project Type</label>
-                  <select id="projectType" name="projectType" required>
-                    <option value="">Select a project type</option>
-                    <option>Full-Stack Web Application</option>
-                    <option>SaaS Application</option>
-                    <option>Admin Dashboard</option>
-                    <option>LMS / Education Platform</option>
-                    <option>API / Backend Development</option>
-                    <option>Existing Application Improvement</option>
-                  </select>
-                </div>
-                <div class="col-12">
-                  <label for="message">Message</label>
-                  <textarea id="message" name="message" rows="5" required placeholder="Briefly describe your project, goals, timeline or current challenge."></textarea>
-                </div>
-                <div class="col-12 d-flex flex-wrap gap-3 align-items-center">
-                  <button class="btn btn-primary-custom" type="submit"><i class="bi bi-send"></i> Send Inquiry</button>
-                  <p class="form-note">This opens your email app with the inquiry filled in.</p>
-                </div>
-              </div>
-            </form>
-          </div>
-        </div>
+        <form class="light" action="mailto:pramodyadav3142@gmail.com" method="post" enctype="text/plain" data-r>
+          <label>Your name <input name="name" autocomplete="name" required></label>
+          <label>Your email <input name="email" type="email" autocomplete="email" required></label>
+          <label>What do you need? <textarea name="message" required></textarea></label>
+          <button class="btn" type="submit">Send enquiry <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg></button>
+          <p class="note" role="status"></p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container-xl d-md-flex justify-content-between align-items-center">
-      <p>© 2026 Pramod Yadav. Full-Stack Developer.</p>
-      <div>
-        <a class="scrollto" href="#portfolio">Projects</a>
-        <a class="scrollto" href="#services">Services</a>
-        <a class="scrollto" href="#contact">Hire Me</a>
-      </div>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Pramod Yadav, Pune</span>
+      <nav aria-label="Links"><a href="https://github.com/PramodY2802">GitHub</a><a href="https://www.linkedin.com/in/pramod-yadav-620808202">LinkedIn</a><a href="https://drive.google.com/file/d/1SBxWADReL5oszUyOzYXLXSaHsvGRXT7r/view?usp=sharing">Resume</a></nav>
     </div>
   </footer>
-
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
-
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/main.js"></script>
-  <script>
-    const filterButtons = document.querySelectorAll('#portfolio-flters li');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        filterButtons.forEach((item) => item.classList.remove('filter-active'));
-        button.classList.add('filter-active');
-        const filter = button.dataset.filter;
-        projectCards.forEach((card) => {
-          const show = filter === '*' || card.dataset.category.includes(filter);
-          card.hidden = !show;
-        });
-      });
-    });
-
-    document.getElementById('contactForm').addEventListener('submit', (event) => {
-      event.preventDefault();
-      const form = event.currentTarget;
-      const name = form.name.value.trim();
-      const email = form.email.value.trim();
-      const projectType = form.projectType.value.trim();
-      const message = form.message.value.trim();
-      const subject = encodeURIComponent(`Project inquiry: ${projectType}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nProject Type: ${projectType}\n\nMessage:\n${message}`);
-      window.location.href = `mailto:pramodyadav3142@gmail.com?subject=${subject}&body=${body}`;
-    });
-  </script>
+  <div class="peek" aria-hidden="true"><img alt=""></div>
 </body>
-
 </html>
-
-
-
